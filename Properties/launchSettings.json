@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "ESP32_ExceptionDecoder": {
+      "commandName": "Project"
+    }
+  }
+}
